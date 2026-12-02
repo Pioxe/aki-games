@@ -2,5 +2,5 @@
 *.csv
 *.parquet
 *.npz
+venv/
 __pycache__/
-.venv/

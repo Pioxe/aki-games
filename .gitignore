@@ -1,1 +1,6 @@
-gamesPC
+﻿
+*.csv
+*.parquet
+*.npz
+__pycache__/
+.venv/

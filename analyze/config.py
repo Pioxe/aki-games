@@ -1,13 +1,16 @@
 from pathlib import Path
 
-PC_CSV_PATH = Path("gamesPC.csv")
-CONSOLE_PARQUET_PATH = Path("gamesConsole.parquet")
+ANALYZE_DIR = Path(__file__).resolve().parent
+PC_CSV_PATH = ANALYZE_DIR / "gamesPC.csv"
+CONSOLE_PARQUET_PATH = ANALYZE_DIR / "gamesConsole.parquet"
+
 PC_SELECTED_COLUMNS = [
     "AppID",
     "Name",
     "Release date",
     "About the game",
     "Header image",
+    "Website",
     "Metacritic score",
     "Metacritic url",
     "User score",
@@ -36,6 +39,7 @@ CONSOLE_SELECTED_COLUMNS = [
     "released",
     "description_raw",
     "background_image",
+    "website",
     "metacritic",
     "metacritic_url",
     "rating",
@@ -50,4 +54,7 @@ CONSOLE_SELECTED_COLUMNS = [
     "ratings_count",
     "reviews_count",
     "playtime",
+    "tba",
+    "parents_count",
+    "game_series_count",
 ]

@@ -1,2 +1,6 @@
-pandas
-pyarrow
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==17.0.0
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6

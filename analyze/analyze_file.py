@@ -13,13 +13,11 @@ def get_pc_csv_columns(file_path: Path) -> list[str]:
 
 def load_pc_games_csv(
     file_path: Path,
-    ignored_columns: set[str] | None = None,
+    selected_columns: list[str] | None = None,
     nrows: int | None = None,
-) -> pd.DataFrame:
+                    ) -> pd.DataFrame:
     column_names = get_pc_csv_columns(file_path)
-    ignored = ignored_columns or set()
-    selected_columns = [col for col in column_names if col not in ignored]
-
+    
     return pd.read_csv(
         file_path,
         skiprows=1,

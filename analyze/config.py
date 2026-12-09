@@ -2,15 +2,52 @@ from pathlib import Path
 
 PC_CSV_PATH = Path("gamesPC.csv")
 CONSOLE_PARQUET_PATH = Path("gamesConsole.parquet")
-
-PC_IGNORED_COLUMNS = {
+PC_SELECTED_COLUMNS = [
+    "AppID",
+    "Name",
+    "Release date",
     "About the game",
-    "Reviews",
     "Header image",
-    "Website",
-    "Support url",
-    "Support email",
-    "Screenshots",
-    "Movies",
-    "Notes",
-}
+    "Metacritic score",
+    "Metacritic url",
+    "User score",
+    "Windows",
+    "Mac",
+    "Linux",
+    "Genres",
+    "Tags",
+    "Categories",
+    "Developers",
+    "Publishers",
+    "Required age",
+    "Price",
+    "DLC count",
+    "Positive",
+    "Negative",
+    "Recommendations",
+    "Estimated owners",
+    "Peak CCU",
+]
+
+CONSOLE_SELECTED_COLUMNS = [
+    "id",
+    "slug",
+    "name",
+    "released",
+    "description_raw",
+    "background_image",
+    "metacritic",
+    "metacritic_url",
+    "rating",
+    "platforms",
+    "parent_platforms",
+    "genres",
+    "tags",
+    "developers",
+    "publishers",
+    "esrb_rating",
+    "added",
+    "ratings_count",
+    "reviews_count",
+    "playtime",
+]

@@ -37,7 +37,6 @@ def run_inspection() -> None:
     #     schema_columns=schema_columns,
     #     sample_df=console_games,
     # )
-    print("\nLoading gamesConsole Parquet", flush=True)
     console_games = load_console_games_parquet(
         file_path=CONSOLE_PARQUET_PATH,
         columns=CONSOLE_SELECTED_COLUMNS,
